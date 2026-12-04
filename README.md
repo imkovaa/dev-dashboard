@@ -1,13 +1,13 @@
 # Dev Dashboard
 
-![Deploy](https://github.com/<ton-pseudo>/dev-dashboard/actions/workflows/deploy.yml/badge.svg)
+![Deploy](https://github.com/imkovaa/dev-dashboard/actions/workflows/deploy.yml/badge.svg)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black)
 ![Zero deps](https://img.shields.io/badge/dépendances-0-brightgreen)
 ![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8)
 
 Un tableau de bord personnel **entièrement personnalisable**, en **JavaScript pur** : aucun framework, aucune dépendance, aucun build. Widgets déplaçables et redimensionnables, thèmes, profils avec code PIN, palette de commandes, installable comme une app.
 
-**Démo : https://&lt;ton-pseudo&gt;.github.io/dev-dashboard/**
+**Démo : https://imkovaa.github.io/dev-dashboard/**
 
 <!-- Ajoute une capture : ![Aperçu](docs/screenshot.png) -->
 
