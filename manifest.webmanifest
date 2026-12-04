@@ -1,0 +1,14 @@
+{
+  "name": "Dev Dashboard",
+  "short_name": "Dashboard",
+  "description": "Dashboard perso personnalisable : widgets, thèmes, profils.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06070b",
+  "theme_color": "#06070b",
+  "lang": "fr",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
